@@ -6,8 +6,8 @@ This is a TwinCAT 3 library project for an abstract object, any Cinnamon class s
 
 ## Version Information
 
-- **Version:** 1.0.0.0
-- **Release Date:** 2025
+- **Version:** 1.0.1.0
+- **Release Date:** 2026
 - **Format:** Markdown (.md)
 - **Language:** English
 
@@ -53,6 +53,11 @@ For questions, feedback, or contributions, please contact:
 - Email: cinnamon@ekvip.com
 
 ## Changelog
+
+### Version 1.0.1.0
+*	changed `GeneralParameters` from type GVL to type ParameterList
+*	updated libraries:
+	*	CNM_ReturnTypes 2.0.0.0
 
 ### Version 1.0.0.0
 *	Build with TwinCAT version 4026.19

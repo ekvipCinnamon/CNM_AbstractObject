@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<testsuites failures="0" tests="11">
+  <testsuite id="0" name="MAIN.objectTest" tests="11" failures="0">
+    <testcase name="inputValidation" assertions="0" classname="MAIN.objectTest" status="PASS" />
+    <testcase name="hasHashcode" assertions="0" classname="MAIN.objectTest" status="PASS" />
+    <testcase name="isEqualToItself" assertions="0" classname="MAIN.objectTest" status="PASS" />
+    <testcase name="isValid" assertions="0" classname="MAIN.objectTest" status="PASS" />
+    <testcase name="hashodesAreDifferent" assertions="0" classname="MAIN.objectTest" status="PASS" />
+    <testcase name="isNotEqualToOther" assertions="0" classname="MAIN.objectTest" status="PASS" />
+    <testcase name="validAddress" assertions="0" classname="MAIN.objectTest" status="PASS" />
+    <testcase name="CloneableObject: cloneableObject: cloneTest" assertions="0" classname="MAIN.objectTest" status="PASS" />
+    <testcase name="ConcreteObject: nonCloneableObject: cloneTest" assertions="0" classname="MAIN.objectTest" status="PASS" />
+    <testcase name="CloneableObject: cloneableObject: deepCloneTest" assertions="0" classname="MAIN.objectTest" status="PASS" />
+    <testcase name="ConcreteObject: nonCloneableObject: deepCloneTest" assertions="0" classname="MAIN.objectTest" status="PASS" />
+  </testsuite>
+</testsuites>

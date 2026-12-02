@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<TcPlcObject Version="1.1.0.1" ProductVersion="3.1.4026.8">
+<TcPlcObject Version="1.1.0.1" ProductVersion="3.1.4026.13">
   <Itf Name="ICloneable" Id="{68483ec3-b439-4b9c-83b4-d1a108ddfc10}">
     <Declaration><![CDATA[(*
 
@@ -160,7 +160,7 @@ METHOD deepDestruct
 
 This method is a self-destruction if the object was created dynamically.
 If the object is a container class, the container content is not destroyed with it,
-for that there is the method :ref:`ICloneable.deepDestruct`
+for that there is the method `ICloneable.deepDestruct`
 
 .. <legal notes>
 

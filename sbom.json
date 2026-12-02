@@ -2,10 +2,10 @@
 	"$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
 	"bomFormat": "CycloneDX",
 	"specVersion": "1.7",
-	"serialNumber": "urn:uuid:620a386e-eeaa-4cb6-92bf-893cb3ff0b4b",
-	"version": 1,
+	"serialNumber": "urn:uuid:2c10e6f6-f36b-4091-b1a6-b38a62fc4be1",
+	"version": 2,
 	"metadata": {
-		"timestamp": "2025-11-24T17:30:34.245Z",
+		"timestamp": "2026-12-02T12:53:05.971Z",
 		"lifecycles": [
 			{
 				"phase": "build"
@@ -59,8 +59,8 @@
 		"component": {
 			"bom-ref": "CNM_AbstractObject",
 			"type": "library",
-			"name": "cnm4026-abstract-object-lib",
-			"version": "1.0.0.0",
+			"name": "CNM_AbstractObject",
+			"version": "1.0.1.0",
 			"description": "",
 			"licenses": [
 				{
@@ -78,7 +78,7 @@
 				},
 				{
 					"type": "documentation",
-					"url": "https://static.ekvip.de/docs/CNM_AbstractObject/1.0.0.0",
+					"url": "https://static.ekvip.de/docs/CNM_AbstractObject/1.0.1.0",
 					"comment": "Library documentation"
 				},
 				{
@@ -103,7 +103,7 @@
 			"bom-ref": "CNM_ReturnTypes",
 			"type": "library",
 			"name": "CNM_ReturnTypes",
-			"version": "1.*",
+			"version": "2.*",
 			"description": "",
 			"supplier": {
 				"name": "ekvip automation GmbH"

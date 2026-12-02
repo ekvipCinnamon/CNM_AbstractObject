@@ -8,7 +8,7 @@
     <WriteProductVersion>true</WriteProductVersion>
     <GenerateTpy>false</GenerateTpy>
     <Name>AbstractObjectTestLib</Name>
-    <ProgramVersion>3.1.4026.11</ProgramVersion>
+    <ProgramVersion>3.1.4026.20</ProgramVersion>
     <Application>{5a8b0fc5-aaa8-4df8-997c-648e9ce87c1e}</Application>
     <TypeSystem>{5f64951b-6c76-490a-99fd-e3320790e70e}</TypeSystem>
     <Implicit_Task_Info>{6940d7dd-5c3f-4e53-9fb2-99224a875352}</Implicit_Task_Info>
@@ -811,10 +811,10 @@ legal notes
   </ItemGroup>
   <ItemGroup>
     <PlaceholderResolution Include="CNM_AbstractObject">
-      <Resolution>CNM_AbstractObject, 4.0.* (ekvip automation GmbH)</Resolution>
+      <Resolution>CNM_AbstractObject, 1.0.1.0 (ekvip automation GmbH)</Resolution>
     </PlaceholderResolution>
     <PlaceholderResolution Include="CNM_ReturnTypes">
-      <Resolution>CNM_ReturnTypes, 5.* (ekvip automation GmbH)</Resolution>
+      <Resolution>CNM_ReturnTypes, 2.* (ekvip automation GmbH)</Resolution>
     </PlaceholderResolution>
     <PlaceholderResolution Include="Tc2_Standard">
       <Resolution>Tc2_Standard, 3.4.* (Beckhoff Automation GmbH)</Resolution>
@@ -840,8 +840,8 @@ legal notes
   <ProjectExtensions>
     <PlcProjectOptions>
       <XmlArchive>
-  <Data>
-    <o xml:space="preserve" t="OptionKey">
+        <Data>
+          <o xml:space="preserve" t="OptionKey">
       <v n="Name">"&lt;ProjectRoot&gt;"</v>
       <d n="SubKeys" t="Hashtable" ckt="String" cvt="OptionKey">
         <v>{192FAD59-8248-4824-A8DE-9177C94C195A}</v>
@@ -899,14 +899,14 @@ legal notes
       </d>
       <d n="Values" t="Hashtable" />
     </o>
-  </Data>
-  <TypeList>
-    <Type n="Boolean">System.Boolean</Type>
-    <Type n="Hashtable">System.Collections.Hashtable</Type>
-    <Type n="OptionKey">{54dd0eac-a6d8-46f2-8c27-2f43c7e49861}</Type>
-    <Type n="String">System.String</Type>
-  </TypeList>
-</XmlArchive>
+        </Data>
+        <TypeList>
+          <Type n="Boolean">System.Boolean</Type>
+          <Type n="Hashtable">System.Collections.Hashtable</Type>
+          <Type n="OptionKey">{54dd0eac-a6d8-46f2-8c27-2f43c7e49861}</Type>
+          <Type n="String">System.String</Type>
+        </TypeList>
+      </XmlArchive>
     </PlcProjectOptions>
   </ProjectExtensions>
 </Project>

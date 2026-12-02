@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<TcPlcObject Version="1.1.0.1" ProductVersion="3.1.4026.8">
+<TcPlcObject Version="1.1.0.1" ProductVersion="3.1.4026.13">
   <POU Name="Object" Id="{2941d2f5-06fc-476d-bfbd-1ac799790b91}" SpecialFunc="None">
     <Declaration><![CDATA[(*
 
@@ -10,9 +10,10 @@ Every cinnamon class must implement the interface :ref:`IObject`.
 To simplify this there is this abstract class to simply derive from it.
 This makes it possible to keep different classes very general, such as lists. 
 
-**Attention:**
-	**If another implementation for** ``IObject`` **is used, only the other implementation must be used**,
-	otherwise one runs the risk that the hash code is no longer unique. 
+:::warning
+**If another implementation for** ``IObject`` **is used, only the other implementation must be used**,
+otherwise one runs the risk that the hash code is no longer unique. 
+:::
 
 .. <legal notes>
 
@@ -105,8 +106,9 @@ PROPERTY FINAL address :__XWORD
 This abstract property returns the class name of the concrete object, 
 which is useful for debugging purpose.
 
-**Attention:**
-	For derivations: **It is necessary that this property is overridden by the concrete class**
+:::note
+For derivations: **It is necessary that this property is overridden by the concrete class**
+:::
 
 .. <legal notes>
 
@@ -153,9 +155,10 @@ Only if the return value is ``CNM_ReturnTypes.CloneResult.SUCCESS``
 the output ``clonedObject`` points to the new object
 otherwise ``clonedObject`` is NULL.  
 
-**Attention:**
-	For derivations: **If a derived class needs ``clone`` this method must be overwritten.**
-	and don't forget the attribute ``{attribute 'enable_dynamic_creation'}``  
+:::note
+For derivations: **If a derived class needs ``clone`` this method must be overwritten.**
+and don't forget the attribute ``{attribute 'enable_dynamic_creation'}``  
+:::
 
 .. <legal notes>
 
@@ -196,8 +199,9 @@ clone			:= CNM_ReturnTypes.CloneResult.CLONE_IS_NOT_SUPPORTED;
 This method compares a foreign object with the own one, this is needed for sort orders.
 The abstract class evaluates every object that is NULL as greater, and all other objects as equal. 
 
-**Attention:**
-	For derivations: **If a derived class needs sorting this method must be overwritten.** 
+:::note
+For derivations: **If a derived class needs sorting this method must be overwritten.**
+::: 
 
 .. <legal notes>
 
@@ -256,9 +260,10 @@ Only if the return value is ``CNM_ReturnTypes.CloneResult.SUCCESS``
 the output ``clonedObject`` points to the new object
 otherwise ``clonedObject`` is NULL.  
 
-**Attention:**
-	For derivations: **If a derived class needs ``deepClone`` this method must be overwritten.**
-	and don't forget the attribute ``{attribute 'enable_dynamic_creation'}``, even for container content 
+:::note
+For derivations: **If a derived class needs ``deepClone`` this method must be overwritten.**
+and don't forget the attribute ``{attribute 'enable_dynamic_creation'}``, even for container content 
+:::
 
 .. <legal notes>
 
@@ -299,9 +304,10 @@ deepClone		:= CNM_ReturnTypes.CloneResult.CLONE_IS_NOT_SUPPORTED;
 This method is a self-destruction if the object was created dynamically.
 If the object is a container class, the container content is destroyed with it.
 
-**Attention:**
-	For derivations: **If a derived class needs ``deepDestruct`` this method must be overwritten.**
-	otherwise it just calls :ref:`Object.destruct`. 
+:::note
+For derivations: **If a derived class needs ``deepDestruct`` this method must be overwritten.**
+otherwise it just calls `Object.destruct`.
+:::	 
 
 
 .. <legal notes>
@@ -333,7 +339,7 @@ METHOD deepDestruct
 
 This method is a self-destruction if the object was created dynamically.
 If the object is a container class, the container content is not destroyed with it,
-for that there is the method :ref:`ICloneable.deepDestruct`
+for that there is the method `ICloneable.deepDestruct`
 
 .. <legal notes>
 
@@ -406,7 +412,7 @@ END_VAR
 The constructor ``FB_init`` is needed to create an unique hash code.
 The hash code is a pseudo random number create with a [xorshift](https://en.wikipedia.org/wiki/Xorshift) algorithm.
 It can be overwritten on derivations, because it will be called implicit, ``SUPER^.FB_init()`` is not required.
-For more information check: [Behavoir with derived function blocks](https://infosys.beckhoff.com/content/1033/tc3_plc_intro/5482088715.html?id=6983869892358031022)
+For more information check: [Behavior with derived function blocks](https://infosys.beckhoff.com/content/1033/tc3_plc_intro/5482088715.html?id=6983869892358031022).
 
 .. <legal notes>
 
@@ -497,8 +503,9 @@ PROPERTY FINAL hashcode :Hashcode
 This method is used to check if two objects are equal. 
 If the hash code of the objects is identical, then the foreign object is the same.
 
-**Attention:**
-	For derivations: **This method must not be overwritten** 
+:::note
+For derivations: **This method must not be overwritten**
+::: 
 
 .. <legal notes>
 
@@ -574,9 +581,10 @@ PROPERTY FINAL isObjectAlive :BOOL
 
 This method is a helper method to check if an object is NULL.
 
-**Attention:**
-	It calls :ref:`Object.isObjectValid`
-	For details please check :ref:`Object.isObjectValid` 
+:::note
+It calls :ref:`Object.isObjectValid`
+For details please check `Object.isObjectValid`
+::: 
 
 .. <legal notes>
 
@@ -613,11 +621,12 @@ END_VAR
 
 This method is a helper method to check if an object is valid.
 
-**Attention:**
-	It checks the address of the reference for plausibility,
-	if it looks safe it __TRY's to access ``isObjectAlive`` property.
-	This is done to avoid the catch case which is 100 times slower.
-	Will return FALSE for objects which were __DELETE'd.
+:::note
+It checks the address of the reference for plausibility,
+if it looks safe it __TRY's to access ``isObjectAlive`` property.
+This is done to avoid the catch case which is 100 times slower.
+Will return `FALSE` for objects which were __DELETE'd.
+:::
 
 .. <legal notes>
 

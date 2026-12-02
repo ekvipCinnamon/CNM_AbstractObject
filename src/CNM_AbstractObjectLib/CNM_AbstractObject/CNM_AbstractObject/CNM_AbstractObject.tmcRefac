@@ -2,9 +2,9 @@
 <Refactors>
   <Renames>
     <RenamedType>
-      <Type guid="1d604bea-df5e-43e9-a4ce-4d9e9265b1d5">PARAMETERS</Type>
+      <Type guid="1d604bea-df5e-43e9-a4ce-4d9e9265b1d5">GENERALPARAMETERS</Type>
       <From>Parameters</From>
-      <To>GeneralParameters</To>
+      <To>GeneralParameters_o</To>
     </RenamedType>
   </Renames>
 </Refactors>

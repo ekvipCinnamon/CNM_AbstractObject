@@ -751,7 +751,7 @@ legal notes
 .. &lt;/legal notes&gt;
 </Description>
     <Title>CNM_AbstractObject</Title>
-    <ProjectVersion>1.0.0.0</ProjectVersion>
+    <ProjectVersion>1.0.1.0</ProjectVersion>
     <DocFormat>reStructuredText</DocFormat>
     <POUsForPropertyAccessIncluded>true</POUsForPropertyAccessIncluded>
     <GlobalVersionStructureIncluded>true</GlobalVersionStructureIncluded>
@@ -838,7 +838,7 @@ legal notes
   </ItemGroup>
   <ItemGroup>
     <PlaceholderResolution Include="CNM_ReturnTypes">
-      <Resolution>CNM_ReturnTypes, 1.* (ekvip automation GmbH)</Resolution>
+      <Resolution>CNM_ReturnTypes, 2.* (ekvip automation GmbH)</Resolution>
     </PlaceholderResolution>
     <PlaceholderResolution Include="Tc2_Standard">
       <Resolution>Tc2_Standard, 3.4.5.0 (Beckhoff Automation GmbH)</Resolution>
@@ -873,6 +873,12 @@ legal notes
         <o>
           <v n="Name">"{29BD8D0C-3586-4548-BB48-497B9A01693F}"</v>
           <d n="SubKeys" t="Hashtable" ckt="String" cvt="OptionKey">
+            <v>NamingConventions</v>
+            <o>
+              <v n="Name">"NamingConventions"</v>
+              <d n="SubKeys" t="Hashtable" />
+              <d n="Values" t="Hashtable" />
+            </o>
             <v>Rules</v>
             <o>
               <v n="Name">"Rules"</v>

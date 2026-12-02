@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<TcPlcObject Version="1.1.0.1" ProductVersion="3.1.4026.8">
-  <GVL Name="GeneralParameters" Id="{1d604bea-df5e-43e9-a4ce-4d9e9265b1d5}">
+<TcPlcObject Version="1.1.0.1" ProductVersion="3.1.4026.13">
+  <GVL Name="GeneralParameters" Id="{1e171837-be7f-439b-9804-0ca61c52eb25}" ParameterList="True">
     <Declaration><![CDATA[(*
 
 ## Short summary

@@ -1,11 +1,11 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<TcPlcObject Version="1.1.0.1" ProductVersion="3.1.4026.8">
+<TcPlcObject Version="1.1.0.1" ProductVersion="3.1.4026.13">
   <Itf Name="IObject" Id="{a04d1875-6497-46d0-aa52-6c8b68a7d941}">
     <Declaration><![CDATA[(*
 
 ## Short summary
 
-Every Coding Ninja Monkey class must implement the interface :ref:`IObject`.
+Every Cinnamon class should implement this interface..
 This makes it possible to keep different classes very general, such as lists. 
 
 .. <legal notes>
